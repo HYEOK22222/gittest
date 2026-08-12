@@ -1,16 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>로그인 화면</title>
   </head>
   <body>
-    <div>
-      <input type="text" id="userId" placeholder="아이디 입력" />
-      <input type="text" id="userpass" placeholder="비밀번호 입력" />
-      <button onclick="button1()">로그인</button>
-      <button onclick="button2()">취소</button>
-    </div>
+    <form action="">
+      <filedset>
+        <legend>로그인</legend>
+        <input type="text" name="userId" id="userId" /><br />
+        <input type="password" name="password" id="password" /><br />
+        <input type="submit" value="로그인" />
+        <input type="reset" value="취소" />
+      </filedset>
+    </form>
   </body>
 </html>
